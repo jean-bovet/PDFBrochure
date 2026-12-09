@@ -95,4 +95,5 @@ are left blank.
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT — see [LICENSE](LICENSE). The app bundles the Sparkle update framework, whose
+licence is in [THIRD-PARTY.md](THIRD-PARTY.md).

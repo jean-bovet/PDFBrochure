@@ -161,7 +161,9 @@ key is what existing installs trust.
 - `scripts/release.sh` — orchestrates the whole pipeline.
 - `scripts/sparkle/{generate_appcast,sign_update,generate_keys}` — vendored
   Sparkle CLI tools.
-- `Frameworks/Sparkle.framework/` — vendored Sparkle 2 runtime.
+- `Frameworks/Sparkle.framework/` — vendored Sparkle 2 runtime. Its MIT licence notice is in
+  `THIRD-PARTY.md`: when you bump Sparkle, replace the text there with the new version's
+  `LICENSE`, and paste it into the release notes of each release that ships the framework.
 - `PDFBrochure.entitlements` — hardened-runtime entitlements (includes
   `com.apple.security.cs.disable-library-validation` so Sparkle's bundled
   XPC services load).
